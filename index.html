@@ -1,0 +1,75 @@
+<html>
+<head>
+    <title>Little Leaders Nursery School</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <img src="images.png" alt="Little Leaders Nursery Logo" width="70" style="float: left;"></a>        
+    <h3>LITTLE LEADERS NURSERY SCHOOL</h3>
+    <nav>
+        <a href="index.html">Home</a> ||
+        <a href="about_us.html">About</a> 
+    </nav> 
+</header>
+
+<section class="home" style="background-image: url('slide1.jpg'); background-size: cover; background-position: center;">
+    <h2>Where Learning is Fun! </h2>
+    <p>We nurture young minds through play, creativity and love.</p>
+     <button onclick="click_me22()">Join Us Now</button>
+</section>
+
+<section class="activities" style="padding: 90px;">
+    <h2>Our Activities</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Story Time</h3>
+            <p>Engaging stories to spark imagination.</p>
+        </div>
+        <div class="card">
+            <h3>Music</h3>
+            <p>Singing and dancing activities.</p>
+        </div>
+        <div class="card">
+            <h3>Art</h3>
+            <p>Creative drawing and painting.</p>
+        </div>
+        <div class="card">
+            <h3>Play</h3>
+            <p>Outdoor fun and games.</p>
+        </div>
+    </div>
+</section>
+
+
+<section class="contact-section" style="background-color: white;  padding: 50px;">
+   <center> 
+    <h2>Contact Us </h2>
+    <p>We would love to hear from you!</p>
+
+    <form id="contactForm">
+        <input type="text" id="name" placeholder="Parent's Name" required>
+        <input type="email" id="email" placeholder="Email Address" required>
+        <input type="text" id="child" placeholder="Child's Age" required> <br>
+        <textarea id="message" placeholder="Your Message" required></textarea> <br>
+        <button type="submit" onclick="click_me23()">Send Message</button>
+    </form>
+    </center>
+</section>
+
+<footer>
+    <p>© 2026 Little Leaders Nursery School</p>
+</footer>
+
+</body>
+
+<script>
+        function click_me22(){
+            alert('Enroll Successfully!!')
+        }
+        function click_me23(){
+            alert('Sent Delivered!!')
+        }
+    </script>
+</html>
